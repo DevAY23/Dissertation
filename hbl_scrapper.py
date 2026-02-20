@@ -1,7 +1,4 @@
-"""
-Fixed HBL Camoufox Scraper
-Properly handles Cloudflare with persistent cookies
-"""
+
 
 from camoufox.sync_api import Camoufox
 from bs4 import BeautifulSoup
